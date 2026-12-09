@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Development continues in [AIMER 2027](https://github.com/Smartappli/AIMER_2027). This repository preserves the standalone PyCaret service for reference.
+
 # AIMER-PYCARET
 
 ![978b10b7-eff0-4515-b816-9e554ae52cad](https://github.com/Smartappli/AIMER-PYCARET/assets/26173534/74b36c16-c2ad-4759-b925-041b2b82ec35)
